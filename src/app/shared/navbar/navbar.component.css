@@ -1,0 +1,17 @@
+.navbar {
+    display: flex;
+    gap: 20px;
+    background-color: #1e1e1e;
+    padding: 20px;
+    margin: 0;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.active {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
